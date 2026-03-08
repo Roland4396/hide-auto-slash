@@ -1,0 +1,10 @@
+{
+  "display_name": "自动隐藏桥接",
+  "loading_order": 15,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "local-draft",
+  "version": "0.1.0",
+  "description": "仅通过官方 /hide 与 /unhide 自动维护隐藏区间（草稿）"
+}
